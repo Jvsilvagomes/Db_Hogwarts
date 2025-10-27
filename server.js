@@ -14,8 +14,6 @@ app.get("/", (req, res) => {
     res.send("🚀 Servidor funcionando...");
 });
 
-
-//Rotas
 app.use("/bruxos", bruxosRoutes);
 
 app.listen(serverPort, () => {
